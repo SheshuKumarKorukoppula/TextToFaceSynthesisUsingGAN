@@ -1,2 +1,0 @@
-python UIChange.py
-pause
